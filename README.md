@@ -25,8 +25,8 @@ To write a program to implement the Decision Tree Classifier Model for Predictin
 ```
 /*
 Program to implement the Decision Tree Classifier Model for Predicting Employee Churn.
-Developed by:Nevathitha N
-RegisterNumber: 212224230185
+Developed by: ASHVIN K
+RegisterNumber: 212224060027
 */
 import numpy as np
 import pandas as pd
